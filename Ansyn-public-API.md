@@ -34,20 +34,50 @@ export const layoutOptions = new Map<LayoutKey, MapsLayout>([
 ```
 
 ## Shadow mouse
-### getShadowMouse(cb)
+### getShadowMouse(cb: PushManager<Point>)
+
+Subscribes to shadow mouse location event updates.
+
+Usage example:
+```typescript
+api.getShadowMouse(pointerMove$ => pointerMove$.subscribe(point => console.log(point)))
+```
 
 ### stopShadowMouse()
 
+Unsubscribes from shadow mouse location event updates.
+
 ### setOutSourceMouseShadow(coordinates: [number, number])
 
-## goToPosition(position: Array<number>)
+Sets a shadow mouse location in the component.
+
+## Position
+
+### goToPosition(position: Array<number>)
+
 Receives a position in EPSG:4326 and flies to the given location.
 
+### mapPosition$: PushManager<Point>
 
-# loadDefaultCase()
+Pushes position updates in EPSG:4326.
 
+Usage Example: 
+```typescript
+api..mapPosition$.subscribe(position => {
+    const pos = JSON.stringify(position.payload.position.projectedState.center);
+    console.log(position)
+});
+```
 
-# displayOverLay(overlay: Overlay)
+## Overlays display
+
+### loadDefaultCase()
+Loads the default case.
+
+### displayOverLay(overlay: Overlay)
+
+Displays an overlay on the active map.
+
 ```typescript
 export class Overlay {
 	id: string;
