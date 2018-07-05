@@ -1,4 +1,4 @@
-1. Build the bundle:
+1. Build the bundle inside the Ansyn project, like:
 ```bash
 ANSYN_ROOT=~/Desktop/Development/Columbus/ansyn/build/buildBundle
 cd $ANSYN_ROOT
