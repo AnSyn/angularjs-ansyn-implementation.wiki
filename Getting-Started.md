@@ -12,7 +12,7 @@ gulp createCdn
 ```
 Explanation: When using the Ansyn component from Angular 1, we need to not include zone.js in Ansyn, because it is already included in Angular 1.
 
-3. Copy Ansyn's assets (images, fonts, etc). See the following script, which does a component build https://github.com/AnSyn/ansyn-angular1/blob/master/build.sh
+3. Copy Ansyn's assets (images, fonts, etc). See the `build.sh` script, which does a full component build https://github.com/AnSyn/ansyn-angular1/blob/master/build.sh
 
 4. Create an `AsnynBuilder` object. See https://github.com/AnSyn/ansyn-angular1/blob/master/app/view1/view1.js#L16.
 
