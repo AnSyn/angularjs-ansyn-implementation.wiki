@@ -78,6 +78,10 @@ Loads the default case.
 
 Displays an overlay on the active map.
 
+### setOverlays(overlays: Overlay[])
+
+Sets overlays in the timeline.
+
 ```typescript
 export class Overlay {
 	id: string;
