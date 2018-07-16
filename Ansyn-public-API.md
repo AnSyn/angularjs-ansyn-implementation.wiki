@@ -4,11 +4,11 @@ Ansyn as component exposes the following methods:
 
 ## Layout
 
-### changeWindowLayout(windowLayout: WindowLayout)
+### changeWindowLayout(windowLayout: IWindowLayout)
 Controls the appearance of the component. 
 
 ```typescript
-export interface WindowLayout {
+export interface IWindowLayout {
 	menu: boolean,
 	statusBar: boolean,
 	timeLine: boolean,
@@ -23,7 +23,7 @@ Controls the maps layout.
 ```typescript
 export type LayoutKey = 'layout1' | 'layout2' | 'layout3' | 'layout4' | 'layout5' | 'layout6';
 
-export const layoutOptions = new Map<LayoutKey, MapsLayout>([
+export const layoutOptions = new Map<LayoutKey, IMapsLayout>([
 	['layout1', { id: 'layout1', mapsCount: 1 }],
 	['layout2', { id: 'layout2', mapsCount: 2 }],
 	['layout3', { id: 'layout3', mapsCount: 2 }],
@@ -74,16 +74,16 @@ api..mapPosition$.subscribe(position => {
 ### loadDefaultCase()
 Loads the default case.
 
-### displayOverLay(overlay: Overlay)
+### displayOverLay(overlay: IOverlay)
 
 Displays an overlay on the active map.
 
-### setOverlays(overlays: Overlay[])
+### setOverlays(overlays: IOverlay[])
 
 Sets overlays in the timeline.
 
 ```typescript
-export class Overlay {
+export class IOverlay {
 	id: string;
 	footprint?: any;
 	sensorType?: string;
